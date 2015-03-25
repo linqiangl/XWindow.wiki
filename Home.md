@@ -6,6 +6,9 @@ Welcome to the XWindow wiki!
    */
 ********************************************************************************
 xspy.c
+
+Record X11 keypress events to a log file — Edit
+
 Original: Jon A. Maxwell
 Rework:   Mitchell Perilstein
 
