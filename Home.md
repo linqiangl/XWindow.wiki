@@ -4,3 +4,10 @@ Welcome to the XWindow wiki!
 
 　　gcc xtester.c-o xtester -lXtst -lX11 -L/usr/X11R6/lib
    */
+********************************************************************************
+xspy.c
+Original: Jon A. Maxwell
+Rework:   Mitchell Perilstein
+
+Very crude (and buggy!) way to record X keydown events to a log file. YMMV.
+********************************************************************************
